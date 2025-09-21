@@ -1,12 +1,6 @@
 ## Objetivo Geral
 
-Desenvolver uma animação interativa no Alice 3 que:
-
-Conte a história de forma engajadora.
-
-Sirva como material didático para ensino de Orientação a Objetos
-
-Demonstre praticamente os conceitos de OO através de UML
+Desenvolver uma animação educativa interativa no Alice 3 que combine uma narrativa inspiradora sobre perseverança e meio ambiente com o ensino prático de conceitos de Orientação a Objetos (OO).
 
 ## Semana 01/09 - 07/09
 ### Pré-Produção
@@ -79,11 +73,28 @@ Animar cena por cena usando a interface de programação visual do Alice 3:
 
   4.Cena 5: Crescimento da árvore em time-lapse com resize e efeitos de luz (set glow).
 
+d) Desenvolvimento Incremental por Cenas
+
+1.Cena 1: Implementar classes base com herança
+
+2.Cena 2: Demonstrar polimorfismo e concorrência
+
+3.Cena 3: Aplicar encapsulamento e persistência
+
+4.Cena 4: Implementar modularização complexa
+
+5.Cena 5: Demonstrar todos conceitos integrados
+
 d) Efeitos Visuais (VFX) no Alice 3
 
 Adicionar partículas de luz para a semente mágica.
 
 Efeitos de poeira, vento e propagação da vida pela terra árida com ajustes de textura e cor.
+
+e) Controle de Qualidade
+
+· Testes unitários para cada método crítico
+· Validação de performance e usabilidade
 
 ## Semana 22/09 - 26/09
 ### Pós-Produção
@@ -108,5 +119,15 @@ Exibir o corte final para uma audiência teste (crianças e famílias).
 
 Coletar feedback e ajustar detalhes (ex.: timing de piadas, clareza da mensagem).
 
+d) Video Aulas Explicativas
+
+Gravar tutoriais mostrando implementação.
+
+Editar material com diagramas UML.
+
+e) Relatório Técnico
+
+Explicar aplicação de cada conceito de OO
+
 ## Conclusão 
-Este planejamento garante que a animação seja desenvolvida de forma organizada, mantendo a fidelidade ao storyboard e à mensagem central sobre perseverança e meio ambiente. 
+Este planejamento garante que a animação seja desenvolvida de forma organizada, mantendo a fidelidade ao storyboard e à mensagem central sobre perseverança e meio ambiente. Garante execução organizada e alinhada com os objetivos educacionais do projeto, transformando o storyboard em uma ferramenta de ensino eficaz de Orientação a Objetos.
