@@ -70,7 +70,7 @@ Animar cena por cena usando a interface de programação visual do Alice 3:
 
   2.Cena 2: Transição de cores (quente → fria) com ajustes de iluminação e efeitos de destruição (usar set color e set opacity).
 
-  3.Cena 4: Sequência de obstáculos (escalada, sede, interação com os pardais) com move e turn.
+  3.Cena 3 e 4: Sequência de obstáculos (escalada, sede, interação com os pardais) com move e turn.
 
   4.Cena 5: Crescimento da árvore em time-lapse com resize e efeitos de luz (set glow).
 
