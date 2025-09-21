@@ -103,5 +103,5 @@ Exibir o corte final para uma audiência teste (crianças e famílias).
 
 Coletar feedback e ajustar detalhes (ex.: timing de piadas, clareza da mensagem).
 
-### Conclusão 
-Este planejamento garante que a animação seja desenvolvida de forma organizada, mantendo a fidelidade ao storyboard e à mensagem central sobre perseverança e meio ambiente. 🎬🌱
+## Conclusão 
+Este planejamento garante que a animação seja desenvolvida de forma organizada, mantendo a fidelidade ao storyboard e à mensagem central sobre perseverança e meio ambiente. 
