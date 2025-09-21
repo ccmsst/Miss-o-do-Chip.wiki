@@ -32,7 +32,7 @@ Style Guide: Ajustar cores e iluminação diretamente no Alice 3 para manter con
 
 c) Voice Over e Trilha Sonora
 
-Selecionar quem vai gravar diálogos de qual personagem .
+Selecionar quem vai gravar diálogos de qual personagem.
 
 Desenvolver trilha sonora original que acompanhe a narrativa (música alegre, tensa, épica).
 
@@ -93,8 +93,9 @@ Efeitos de poeira, vento e propagação da vida pela terra árida com ajustes de
 
 e) Controle de Qualidade
 
-· Testes unitários para cada método crítico
-· Validação de performance e usabilidade
+Testes unitários para cada método crítico.
+
+Validação de performance e usabilidade.
 
 ## Semana 22/09 - 26/09
 ### Pós-Produção
