@@ -1,7 +1,12 @@
-## Grupo
-Camila Huang (RA: 10419606)
+## Objetivo Geral
 
-Xuanjun Jin (RA: 10436456)
+Desenvolver uma animação interativa no Alice 3 que:
+
+Conte a história de forma engajadora.
+
+Sirva como material didático para ensino de Orientação a Objetos
+
+Demonstre praticamente os conceitos de OO através de UML
 
 ## Semana 01/09 - 07/09
 ### Pré-Produção
