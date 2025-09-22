@@ -54,8 +54,7 @@ Ações: Olit entrega a semente brilhante a Chip. Chip a segura com cuidado e de
 
 Diálogo:
   1. Olit: "Esta é a última semente da Árvore do Coração. Plante-a no centro da terra vazia."
-
-   2.Chip: "Eu vou fazer isso! Vou trazer a vida de volta!"
+  2.Chip: "Eu vou fazer isso! Vou trazer a vida de volta!"
 
 Ilustração Sugerida: Close na semente brilhante nas mãos de Chip. Olit ao fundo, com expressão de esperança.
 
