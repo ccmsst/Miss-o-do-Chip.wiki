@@ -47,8 +47,7 @@ Ilustração Sugerida: Sequência dramática com cores escuras e tons de cinza e
 
 ### CENA 3: A MISSÃO (MEIO - PARTE 2)
 
-Cenário: A toca de Olit – um lugar aconchegante, com objetos naturais e a semente brilhante em destaque.
-
+Cenário: A Olit, no galho, tirou a semente do bolso.
 Personagens: Chip e Olit.
 
 Ações: Olit entrega a semente brilhante a Chip. Chip a segura com cuidado e determinação.
