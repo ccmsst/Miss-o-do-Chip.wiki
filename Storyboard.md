@@ -67,7 +67,7 @@ Cenário: Terreno acidentado – penhascos, rio seco, área árida.
 
 Personagens: Chip, Pam e Pero (pardais brincalhões).
 
-Ações: Chip enfrenta obstáculos: escorrega em uma rocha, quase cai, usa criatividade para beber água. Os pardais tentam distraí-lo, mas ele ignora.
+Ações: Chip enfrenta obstáculos: escorrega em uma rocha, quase cai. Os pardais tentam distraí-lo, mas ele ignora.
 
 Diálogo:
 
