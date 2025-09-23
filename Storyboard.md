@@ -24,9 +24,14 @@ Diálogo:
 
   2.Olit: "Sim, pequeno Chip. Esta floresta sempre nos cuidou..."
 
-Ilustração Sugerida: Chip em primeiro plano, segurando a fruta, com Olit ao fundo, pousado em um galho alto. Cores quentes e vibrantes.
+Ilustração: 
 
-![alt](url)
+![sketch1758580403249_edit_1489738443940910](https://github.com/user-attachments/assets/613adeac-b2e7-48cf-8db2-137e8d2ab2a5)
+
+![sketch1758580887185](https://github.com/user-attachments/assets/63b30c9e-ca9f-4cb8-8a99-f7f4c3ec9ec4)
+
+![sketch1758581368716](https://github.com/user-attachments/assets/f1a8649c-6bad-4f6b-a966-b6fa9f514bee)
+
 
 
 ### CENA 2: A LEMBRANÇA DOLOROSA (MEIO - PARTE 1)
@@ -41,9 +46,10 @@ Diálogo:
 
   1. Olit: "Mas nem sempre foi assim... Houve uma época de escuridão."
 
-Ilustração Sugerida: Sequência dramática com cores escuras e tons de cinza e laranja (fogo). A queda da árvore em câmera lenta.
+Ilustração: 
 
-![alt](url)
+![sketch1758581772612](https://github.com/user-attachments/assets/caa30a9e-1587-4a81-8930-d5186fbb43a5)
+
 
 ### CENA 3: A MISSÃO (MEIO - PARTE 2)
 
@@ -57,9 +63,12 @@ Diálogo:
 
   2.Chip: "Eu vou fazer isso! Vou trazer a vida de volta!"
 
-Ilustração Sugerida: Close na semente brilhante nas mãos de Chip. Olit ao fundo, com expressão de esperança.
+Ilustração: 
 
-![alt](url)
+![sketch1758582953110](https://github.com/user-attachments/assets/53b5bd71-96ee-4849-8e6a-6266b084d012)
+
+![34c0cba5-96a8-48dc-89b2-5f97be750e24](https://github.com/user-attachments/assets/bfce73db-0be9-431d-aa8f-aaa0992ff6f3)
+
 
 ### CENA 4: A JORNADA (MEIO - PARTE 3)
 
@@ -75,9 +84,15 @@ Diálogo:
 
   2.Chip: "Não posso! Tenho uma missão!"
 
-Ilustração Sugerida: Chip subindo uma rocha com dificuldade. Os pardais voando ao redor dele. Cores mais secas e poeirentas.
+Ilustração: 
 
-![alt](url)
+![sketch1758584353751](https://github.com/user-attachments/assets/498c469f-b98d-4fed-81bd-79f2b94f077d)
+
+![sketch1758584579038](https://github.com/user-attachments/assets/6d40e271-d993-4a62-8df1-69e6a1614054)
+
+![sketch1758586492361](https://github.com/user-attachments/assets/de4b274a-8e06-4d9e-9703-8f2f4c89ab8d)
+
+![9ccee009-4040-4d16-a556-2fc329c10acc](https://github.com/user-attachments/assets/c75aef3f-2d71-422f-ac94-bdf8e6ca4d29)
 
 ### CENA 5 O PLANTIO E O RENASCER (FIM)
 
@@ -91,6 +106,12 @@ Diálogo:
 
   1.Olit: "Você conseguiu, Chip. Sua coragem salvou nossa floresta."
 
-Ilustração Sugerida: Sequência em time-lapse mostrando o crescimento da árvore. Cores vibrantes retornam. Todos os animais felizes reunidos.
+Ilustração: 
 
-![alt](url)
+![sketch1758587194376](https://github.com/user-attachments/assets/b1b2f805-04ee-4f16-914e-45639f52ba1c)
+
+![sketch1758587378514](https://github.com/user-attachments/assets/aef76a2c-1158-4824-bed7-6e0aa4b898fd)
+
+![sketch1758588946811](https://github.com/user-attachments/assets/a194086f-aa70-4822-a534-c2a3b9e7cc13)
+
+
