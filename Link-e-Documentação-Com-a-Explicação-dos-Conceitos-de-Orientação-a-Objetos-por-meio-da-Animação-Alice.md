@@ -4,7 +4,7 @@
 
 ## Diagrama de Classes
 
-![alice3](https://github.com/user-attachments/assets/7a719942-0386-4e25-be4e-d415acb9eeab)
+![alice3](https://github.com/user-attachments/assets/e719280a-3f80-4f44-8350-365b033edc75)
 
 ## Abstração e Modularização
 
