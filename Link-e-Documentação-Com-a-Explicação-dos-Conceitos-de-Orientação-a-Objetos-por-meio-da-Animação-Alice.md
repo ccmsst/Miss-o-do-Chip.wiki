@@ -17,7 +17,7 @@
 
   Dividir a animação em módulos independentes por cena (usa cenaAtual de ComtroladorCena para definir qual cena está).
 
-  Criar métodos reutilizáveis para ações comuns (exemplo: falar(), avancarCena()).
+  Criar métodos reutilizáveis para ações comuns (exemplo: avancarCena()).
 
 ## Encapsulamento
 
