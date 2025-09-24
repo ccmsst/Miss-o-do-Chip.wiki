@@ -1,3 +1,11 @@
+## Diagrama de Classes
+
+![alice3](https://github.com/user-attachments/assets/f95be8a2-9cfa-4e7c-8f9d-73c4096bbfaf)
+
+## Link para o video com a explicação dos conceitos apreendidos de Orientação a Objetos por meio da Animação Alice
+
+[text](url)
+
 ## Abstração e Modularização
 
 ### Abstração:
