@@ -9,7 +9,7 @@
 ## Abstração e Modularização
 
 ### Abstração:
-  Cada personagem (exemplo: Classe: Esquilo, Classe: Coruja) será modelado como um objeto com propriedades específicas (cor, tamanho, velocidade) e métodos (mover, falar, interagir).
+  Cada personagem (exemplo: Classe: Esquilo, Classe: Coruja) será modelado como um objeto com propriedades específicas (cor, tamanho, velocidade) e métodos (mover, falar).
 
   Cenários serão abstraídos como classes (exemplo: Classe: Floresta, Classe: TerrenoÁrido) com atributos de iluminação, textura e objetos contidos.
 
