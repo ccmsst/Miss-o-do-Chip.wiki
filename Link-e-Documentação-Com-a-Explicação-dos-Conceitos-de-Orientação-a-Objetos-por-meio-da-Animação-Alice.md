@@ -1,6 +1,6 @@
 ## Link para o vídeo com a explicação dos conceitos apreendidos de Orientação a Objetos por meio da Animação Alice
 
-[text](url)
+[[text](url)](https://youtu.be/nzGX40K-WvU?si=A0j57mj7O1sapu76)
 
 ## Diagrama de Classes
 
